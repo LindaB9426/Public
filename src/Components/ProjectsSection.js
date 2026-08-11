@@ -41,7 +41,18 @@ const projects = [
       { label: "GitHub", url: "https://github.com/LindaB9426/Little-Lemon.git"},
       { label: "Live page", url: "https://lindab9426.github.io/Little-Lemon/"}
     ]
+  },
+  {
+    title: "Trip to Croatia",
+    description:
+      "This was our family’s first big trip together — a trip to Croatia. ",
+    getImageSrc: () => require("../images/croatia.png"),
+    links: [
+      { label: "GitHub", url: "https://github.com/LindaB9426/My-photo-gallery.git"},
+      { label: "Live page", url: "https://my-photo-gallery-alpha.vercel.app/"}
+    ]
   }
+
 
 ];
 
